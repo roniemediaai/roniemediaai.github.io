@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050b18">
+  <meta name="description" content="Ronie Media AI — informasi, edukasi, dan inspirasi seputar kecerdasan buatan, teknologi, tutorial, dan peluang bisnis.">
+  <title>Ronie Media AI — Kenali AI, Kuasai Teknologi, Ciptakan Peluang</title>
+  <style>
+    :root{--bg:#050914;--panel:#0b1428;--panel2:#101e38;--blue:#16a9ff;--cyan:#58dcff;--yellow:#ffe22e;--white:#f5f8ff;--muted:#a8b6cf;--line:rgba(83,180,255,.22)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(ellipse at 50% -20%,#123b78 0%,transparent 42%),var(--bg);color:var(--white);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none} .wrap{width:min(1160px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(5,9,20,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.4px}.brand-mark{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,#087cff,#42dcff);color:#00152c;font-weight:1000;box-shadow:0 0 22px #078dff80}
+    .brand span small{display:block;color:var(--cyan);font-size:10px;letter-spacing:2px}
+    nav{display:flex;gap:25px;color:#c5d4ed;font-size:14px}nav a:hover{color:var(--cyan)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:12px 20px;font-weight:800;background:linear-gradient(90deg,#087dff,#12c8ff);color:#001226;box-shadow:0 8px 28px #008dff38}
+    .menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:10px;padding:8px 11px;font-size:20px}
+    .hero{padding:62px 0 76px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:46px;min-height:610px}
+    .eyebrow{display:inline-flex;gap:9px;align-items:center;color:var(--cyan);font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase}
+    .dot{width:8px;height:8px;border-radius:50%;background:var(--yellow);box-shadow:0 0 14px var(--yellow)}
+    h1{font-size:clamp(42px,6vw,70px);line-height:1.04;letter-spacing:-2.5px;margin:18px 0}
+    h1 em{font-style:normal;color:var(--yellow);text-shadow:0 0 28px #ffe22e25}
+    .lead{font-size:18px;color:#bac9e2;max-width:590px}
+    .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin:28px 0 30px}.btn.secondary{background:transparent;border:1px solid #329eff;color:#dff5ff;box-shadow:none}
+    .stats{display:flex;gap:30px;flex-wrap:wrap}.stat strong{display:block;font-size:22px;color:white}.stat span{font-size:12px;color:var(--muted)}
+    .poster-wrap{position:relative}.poster-wrap:before{content:"";position:absolute;inset:-16px;border:1px solid #149eff8a;border-radius:30px;box-shadow:0 0 45px #008cff35;transform:rotate(2deg)}
+    .poster{display:block;width:100%;border-radius:22px;position:relative;box-shadow:0 25px 80px #000a}
+    .glow{position:absolute;width:230px;height:230px;background:#007bff55;filter:blur(70px);right:-25px;bottom:0}
+    .section{padding:78px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 38px}.kicker{color:var(--cyan);font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase}.section h2{font-size:clamp(30px,4vw,43px);line-height:1.12;margin:10px 0}.section-head p{color:var(--muted);margin:0}
+    .topics{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+    .topic{padding:22px 17px;background:linear-gradient(145deg,#10213e,#091326);border:1px solid var(--line);border-radius:18px;transition:.25s}
+    .topic:hover,.feature:hover{transform:translateY(-5px);border-color:#29baff;box-shadow:0 16px 35px #007bff1c}
+    .ico{font-size:28px;margin-bottom:12px}.topic h3{font-size:16px;margin:0 0 7px}.topic p{font-size:13px;color:var(--muted);margin:0}
+    .about{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+    .about-art{padding:30px;border-radius:24px;border:1px solid var(--line);background:radial-gradient(circle at 50% 35%,#0b5ca4 0%,#0b1c38 48%,#081124 100%);text-align:center}
+    .chip{display:inline-block;padding:10px 17px;border:1px solid #36baff;border-radius:999px;color:#bdeeff;margin:7px;font-size:13px}
+    .about-copy p{color:var(--muted)}.checks{padding:0;list-style:none}.checks li{margin:11px 0;color:#dce8fa}.checks li:before{content:"✓";color:var(--yellow);font-weight:900;margin-right:10px}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;transition:.25s}
+    .feature .tag{font-size:11px;color:var(--cyan);font-weight:900;letter-spacing:1.5px}.feature h3{margin:10px 0}.feature p{color:var(--muted);font-size:14px}.read{color:var(--yellow);font-size:13px;font-weight:800}
+    .banner{padding:44px;border-radius:25px;background:linear-gradient(110deg,#0754a4,#08284b 55%,#111d37);border:1px solid #3abaff66;display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .banner h2{font-size:clamp(27px,4vw,40px);margin:0 0 8px}.banner p{color:#c5d8f0;margin:0}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}.contact p{color:var(--muted)}
+    form{background:var(--panel);padding:25px;border:1px solid var(--line);border-radius:18px}label{display:block;font-size:13px;color:#dbe9ff;margin:12px 0 6px}input,textarea{width:100%;padding:13px 14px;border-radius:10px;border:1px solid #29476b;background:#071124;color:white;font:inherit}textarea{min-height:110px;resize:vertical}button{cursor:pointer;border:0;font:inherit}
+    footer{border-top:1px solid var(--line);padding:27px 0;color:#8fa2c1;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:900px){.hero{grid-template-columns:1fr;gap:40px;padding-top:48px}.poster-wrap{max-width:570px;margin:auto}.topics{grid-template-columns:repeat(2,1fr)}.topics .topic:last-child{grid-column:span 2}.about{grid-template-columns:1fr}.features{grid-template-columns:1fr 1fr}}
+    @media(max-width:650px){.nav{height:66px}nav{display:none;position:absolute;top:66px;left:0;right:0;background:#071124;padding:20px 5%;flex-direction:column;border-bottom:1px solid var(--line)}nav.open{display:flex}.nav-cta{display:none}.menu{display:block}.hero{min-height:auto;padding:48px 0 58px}h1{letter-spacing:-1.5px}.lead{font-size:16px}.section{padding:58px 0}.features,.contact{grid-template-columns:1fr}.banner{padding:28px;display:block}.banner .btn{margin-top:20px}.stats{gap:20px}.poster-wrap:before{inset:-8px}}
+
+    .portrait{width:100%;max-width:380px;border-radius:22px;border:1px solid #36baff;box-shadow:0 20px 60px #0009;display:block;margin:0 auto 18px;aspect-ratio:1/1;object-fit:cover;object-position:center 20%;background:#0b1c38}
+    .about-art .who{font-weight:900;font-size:20px}.about-art .role{color:#bdeeff;font-size:13px}
+    .logo-sm{width:54px;height:54px;object-fit:contain;margin-bottom:10px}
+    .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:s}
+    .step{padding:22px 17px;background:var(--panel);border:1px solid var(--line);border-radius:18px;transition:.25s}.step:hover{transform:translateY(-5px);border-color:#29baff}
+    .step .n{color:var(--yellow);font-weight:900;font-size:13px;letter-spacing:1.5px}.step .where{color:var(--cyan);font-size:12px;font-weight:800;margin:6px 0}.step h3{font-size:16px;margin:4px 0 8px}.step p{font-size:13px;color:var(--muted);margin:0}
+    details{margin-top:18px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:6px 20px}summary{cursor:pointer;font-weight:800;padding:12px 0;color:var(--cyan)}details h3{font-size:16px;margin:18px 0 6px}details p{color:var(--muted);font-size:14px;margin:0 0 8px}
+    .karya{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.karya .feature .tag{color:var(--yellow)}
+    .quote{margin:38px auto 0;max-width:760px;text-align:center;padding:30px;border-radius:22px;border:1px solid #3abaff66;background:linear-gradient(110deg,#0754a4,#08284b 60%,#111d37)}.quote blockquote{margin:0;font-size:clamp(18px,2.6vw,24px);font-weight:800;line-height:1.4}.quote p{margin:12px 0 0;color:#c5d8f0;font-size:14px}
+    nav{gap:18px;font-size:13.5px}
+    @media(max-width:900px){.steps{grid-template-columns:1fr 1fr}.steps .step:last-child{grid-column:span 2}.karya{grid-template-columns:1fr}}
+    @media(max-width:650px){.steps{grid-template-columns:1fr}.steps .step:last-child{grid-column:auto}}
+    .apps{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.apps figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden}.apps img{display:block;width:100%;height:auto}.apps figcaption{padding:16px 20px}.apps figcaption strong{display:block}.apps figcaption span{color:var(--muted);font-size:13px}
+    .links{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
+    @media(max-width:900px){.apps{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home"><div class="brand-mark">R</div><span>RONIE MEDIA AI<small>INFORMASI • EDUKASI • INSPIRASI</small></span></a>
+  <nav id="nav"><a href="#home">Beranda</a><a href="#profil">Profil</a><a href="#perjalanan">Perjalanan</a><a href="#karya">Karya</a><a href="#aplikasi">Aplikasi</a><a href="#konten">Konten</a><a href="#kontak">Kontak</a></nav>
+  <a class="nav-cta" href="#konten">Jelajahi Konten ↗</a><button class="menu" id="menu" aria-label="Buka menu">☰</button>
+</div></header>
+<main>
+<section class="wrap hero" id="home">
+  <div>
+    <div class="eyebrow"><span class="dot"></span> Media teknologi & kecerdasan buatan</div>
+    <h1>Kenali AI.<br>Kuasai Teknologi.<br><em>Ciptakan Peluang.</em></h1>
+    <p class="lead">Selamat datang di Ronie Media AI. Temukan informasi, panduan praktis, dan inspirasi untuk memahami kecerdasan buatan serta memanfaatkannya dalam kehidupan dan dunia usaha.</p>
+    <div class="hero-actions"><a class="btn" href="#topik">Mulai Belajar <span aria-hidden="true">&nbsp;→</span></a><a class="btn secondary" href="#tentang">Kenali Ronie Media</a></div>
+    <div class="stats"><div class="stat"><strong>AI</strong><span>Teknologi masa depan</span></div><div class="stat"><strong>Praktis</strong><span>Mudah dipahami</span></div><div class="stat"><strong>Terbuka</strong><span>Untuk semua kalangan</span></div></div>
+  </div>
+  <div class="poster-wrap"><div class="glow"></div><img class="poster" src="assets/ronie-media-ai.webp" alt="Poster Ronie Media AI"></div>
+</section>
+<section class="section" id="topik"><div class="wrap">
+  <div class="section-head"><div class="kicker">Jelajahi wawasan</div><h2>Satu tempat untuk mengenal dunia AI</h2><p>Materi disajikan dengan bahasa sederhana agar teknologi terasa dekat, mudah dipelajari, dan bisa langsung dicoba.</p></div>
+  <div class="topics">
+    <article class="topic"><div class="ico">🧠</div><h3>Berita AI</h3><p>Ikuti perkembangan dan kabar terbaru kecerdasan buatan.</p></article>
+    <article class="topic"><div class="ico">▶️</div><h3>Tutorial</h3><p>Panduan langkah demi langkah menggunakan berbagai alat AI.</p></article>
+    <article class="topic"><div class="ico">💡</div><h3>Tips & Trik</h3><p>Teknik sederhana untuk bekerja lebih kreatif dan produktif.</p></article>
+    <article class="topic"><div class="ico">📈</div><h3>Peluang Bisnis</h3><p>Ide pemanfaatan teknologi untuk usaha dan ekonomi kreatif.</p></article>
+    <article class="topic"><div class="ico">🚀</div><h3>Teknologi Masa Depan</h3><p>Kenali inovasi yang berpotensi mengubah kehidupan.</p></article>
+  </div>
+</div></section>
+<section class="section" id="tentang"><div class="wrap about">
+  <div class="about-art"><div style="font-size:76px">🤖</div><div class="chip">Artificial Intelligence</div><div class="chip">Kreativitas Digital</div><div class="chip">Peluang Usaha</div><div class="chip">Literasi Teknologi</div></div>
+  <div class="about-copy"><div class="kicker">Tentang kami</div><h2>Teknologi bukan untuk ditakuti. Saatnya dipahami dan dimanfaatkan.</h2><p>Ronie Media AI hadir sebagai media informasi dan edukasi yang mengajak masyarakat mengenal kecerdasan buatan secara bijak. Kami percaya setiap orang dapat belajar teknologi, mengembangkan keterampilan, dan menemukan peluang baru.</p><ul class="checks"><li>Penjelasan AI dengan bahasa yang mudah dipahami</li><li>Tutorial yang berorientasi pada praktik</li><li>Informasi yang mendorong pemanfaatan teknologi secara bertanggung jawab</li><li>Inspirasi untuk kreator, pelajar, pekerja, dan pelaku UMKM</li></ul></div>
+</div></section>
+<section class="section" id="profil"><div class="wrap about">
+  <div class="about-art">
+    <img class="portrait" src="assets/profil.jpg" alt="Foto Sigid Khoironi, S.E.">
+    <div class="who">Sigid Khoironi, S.E.</div><div class="role">Owner SinarMart Kelet &amp; Pengembang Aplikasi Digital</div>
+    <div style="margin-top:12px"><span class="chip">Jepara • Surabaya</span><span class="chip">Alumni SMK Muhammadiyah 01 Keling</span></div>
+  </div>
+  <div class="about-copy"><div class="kicker">Di balik Ronie Media AI</div><h2>Dari Keling, merantau ke Surabaya, hingga menjadi pengusaha dan pengembang aplikasi.</h2>
+    <p>Perjalanan panjang, semangat belajar tanpa batas, dan kecintaan terhadap teknologi informasi menjadi bagian penting dari kisah Sigid Khoironi, S.E. Kisahnya membuktikan bahwa kemauan belajar, ketekunan, dan keberanian mengambil peluang membuka jalan menuju masa depan yang lebih luas.</p>
+    <details><summary>Baca kisah lengkap</summary>
+      <h3>Berawal dari SMK Muhammadiyah 01 Keling</h3><p>Pendidikan kejuruan menjadi fondasi awal: bekal pengetahuan, kedisiplinan, dan semangat mengembangkan diri. Ia lalu memilih merantau ke Surabaya untuk melanjutkan pendidikan dan memperluas pengalaman.</p>
+      <h3>Sarjana Ekonomi dan tutor komputer</h3><p>Di Surabaya ia menyelesaikan S1 dan meraih gelar Sarjana Ekonomi (S.E.), sambil menjadi tutor di sebuah lembaga komputer. Dari sana tumbuh kecintaannya pada dunia IT.</p>
+      <h3>Belajar IT secara otodidak</h3><p>Ia mendalami cara aplikasi dibuat dan sistem bekerja, lalu menghasilkan karya aplikasi toko serta berbagai sistem untuk kebutuhan usaha, dengan prinsip bahwa teknologi harus memberi manfaat nyata.</p>
+      <h3>Pengalaman di perusahaan besar</h3><p>Sebelum membangun usaha sendiri, ia bekerja di beberapa perusahaan besar di berbagai daerah di Indonesia, belajar tentang manajemen, budaya kerja, dan operasional.</p>
+      <h3>SinarMart Kelet</h3><p>Ia kembali ke daerah asal dan menjadi owner SinarMart di Kelet, Jepara, memadukan pengalaman bisnis dengan teknologi.</p>
+    </details>
+  </div>
+</div></section>
+<section class="section" id="perjalanan"><div class="wrap">
+  <div class="section-head"><div class="kicker">Jejak langkah &amp; transformasi</div><h2>Fase perjalanan hidup &amp; karier</h2><p>Dari bangku sekolah kejuruan di Keling hingga kembali membangun ekonomi daerah.</p></div>
+  <div class="steps">
+    <article class="step"><div class="n">01</div><div class="where">Keling, Jepara</div><h3>SMK Muhammadiyah 01 Keling</h3><p>Fondasi pendidikan kejuruan, kedisiplinan, dan tekad melangkah lebih jauh.</p></article>
+    <article class="step"><div class="n">02</div><div class="where">Surabaya</div><h3>Merantau, S1 Ekonomi &amp; Tutor IT</h3><p>Meraih gelar S.E. sambil menjadi tutor di lembaga komputer.</p></article>
+    <article class="step"><div class="n">03</div><div class="where">Otodidak IT</div><h3>Pengembang Aplikasi Digital</h3><p>Belajar pemrograman mandiri hingga melahirkan aplikasi toko dan sistem usaha.</p></article>
+    <article class="step"><div class="n">04</div><div class="where">Nasional</div><h3>Pengalaman Perusahaan Besar</h3><p>Menempa profesionalisme, manajemen operasional, dan budaya kerja.</p></article>
+    <article class="step"><div class="n">05</div><div class="where">Kelet, Jepara</div><h3>Owner SinarMart Kelet</h3><p>Membangun usaha dengan memadukan pengalaman bisnis dan teknologi.</p></article>
+  </div>
+</div></section>
+<section class="section" id="karya"><div class="wrap">
+  <div class="section-head"><div class="kicker">Sinergi bisnis &amp; teknologi</div><h2>Pilar keahlian, karya &amp; kontribusi</h2><p>Perpaduan ilmu ekonomi, manajemen perusahaan, pengembangan perangkat lunak, dan kewirausahaan ritel.</p></div>
+  <div class="karya">
+    <article class="feature"><div class="tag">KELET, JEPARA</div><h3>SinarMart Kelet</h3><p>Usaha ritel yang melayani kebutuhan masyarakat Kelet dengan manajemen operasional modern dan berorientasi pada kepuasan pelanggan.</p></article>
+    <article class="feature"><div class="tag">CUSTOM BUSINESS SOFTWARE</div><h3>Aplikasi Toko &amp; Sistem Usaha</h3><p>Merancang dan membangun perangkat lunak kasir, manajemen inventaris, dan sistem informasi untuk mempercepat pelayanan serta efisiensi bisnis.</p></article>
+    <article class="feature"><div class="tag">COMPUTER TUTOR SURABAYA</div><h3>Edukasi &amp; Mentoring IT</h3><p>Pengalaman membimbing peserta didik di lembaga komputer dalam menguasai keterampilan komputer praktis dan pemecahan masalah digital.</p></article>
+    <article class="feature"><div class="tag">CORPORATE &amp; RETAIL STRATEGY</div><h3>Manajemen &amp; Ekonomi (S.E.)</h3><p>Gelar Sarjana Ekonomi dan pengalaman di perusahaan besar nasional membentuk ketajaman analisis bisnis dan tata kelola yang disiplin.</p></article>
+  </div>
+  <div class="quote"><blockquote>“Jangan hanya menjadi pengguna teknologi. Belajarlah untuk memahami, mengembangkan, dan menciptakan teknologi.”</blockquote><p>Pesan untuk pelajar &amp; alumni SMK: pendidikan kejuruan bukan batas akhir. Belajar dari pengalaman, berkembang dengan pengetahuan, berkarya untuk masa depan.</p></div>
+</div></section>
+<section class="section" id="aplikasi"><div class="wrap">
+  <div class="section-head"><div class="kicker">Karya nyata</div><h2>Aplikasi buatan sendiri</h2><p>Contoh aplikasi kasir dan akuntansi yang dikembangkan untuk SinarMart.</p></div>
+  <div class="apps">
+    <figure><img src="assets/app-pos.jpg" alt="Aplikasi Point of Sale Sinarboga Mart" loading="lazy"><figcaption><strong>Point of Sale &amp; Akuntansi</strong><span>Kasir dengan scan barcode, hold transaksi, pembayaran tunai, kartu, QRIS, dan piutang.</span></figcaption></figure>
+    <figure><img src="assets/app-dashboard.jpg" alt="Dashboard akuntansi SinarMart" loading="lazy"><figcaption><strong>Dashboard Akuntansi</strong><span>Jurnal otomatis, buku besar, neraca, laba rugi, dan rekonsiliasi penerimaan harian.</span></figcaption></figure>
+  </div>
+</div></section>
+<section class="section" id="konten"><div class="wrap">
+  <div class="section-head"><div class="kicker">Ruang belajar</div><h2>Konten yang dekat dengan kebutuhan Anda</h2><p>Pilih topik yang ingin Anda pelajari. Konten baru dapat ditambahkan melalui pengelolaan website.</p></div>
+  <div class="features">
+    <article class="feature"><div class="tag">01 / PEMULA</div><h3>Mulai Mengenal AI</h3><p>Pahami apa itu AI, bagaimana cara kerjanya secara umum, dan contoh penggunaannya dalam keseharian.</p><a class="read" href="#kontak">Minta materi →</a></article>
+    <article class="feature"><div class="tag">02 / KETERAMPILAN</div><h3>Belajar Membuat Konten</h3><p>Kenali alur membuat ide, naskah, gambar, suara, hingga video dengan bantuan perangkat AI.</p><a class="read" href="#kontak">Minta tutorial →</a></article>
+    <article class="feature"><div class="tag">03 / PRODUKTIVITAS</div><h3>AI untuk Dunia Usaha</h3><p>Pelajari kemungkinan pemanfaatan AI untuk promosi, pelayanan pelanggan, dan pengembangan UMKM.</p><a class="read" href="#kontak">Diskusikan ide →</a></article>
+  </div>
+</div></section>
+<section class="section"><div class="wrap"><div class="banner"><div><div class="kicker">Jangan berhenti belajar</div><h2>Jadilah bagian dari perubahan digital.</h2><p>Ikuti Ronie Media AI untuk mendapatkan informasi dan inspirasi teknologi.</p></div><a class="btn" href="#kontak">Hubungi Ronie Media ↗</a></div></div></section>
+<section class="section" id="kontak"><div class="wrap contact">
+  <div><div class="kicker">Terhubung bersama kami</div><h2>Punya pertanyaan atau ide kolaborasi?</h2><p>Hubungi Ronie Media AI lewat WhatsApp, atau ikuti konten kami di TikTok.</p><div class="links"><a class="btn" href="https://wa.me/6281326478005" target="_blank" rel="noopener">WhatsApp 0813-2647-8005 ↗</a><a class="btn secondary" href="https://www.tiktok.com/search?q=ronie%20media%20ai" target="_blank" rel="noopener">TikTok: Ronie Media AI ↗</a></div><p><strong style="color:white">RONIE MEDIA AI</strong><br>Informasi • Edukasi • Inspirasi</p></div>
+  <form id="contactForm"><label for="name">Nama</label><input id="name" name="name" required placeholder="Nama Anda"><label for="message">Pesan</label><textarea id="message" name="message" required placeholder="Tuliskan pesan Anda..."></textarea><button class="btn" type="submit" style="margin-top:16px;width:100%">Kirim via WhatsApp ↗</button></form>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Ronie Media AI. Hak cipta dilindungi.</span><span>Kelet, Keling, Jepara — Jawa Tengah • Kenali AI • Kuasai Teknologi • Ciptakan Peluang</span></div></footer>
+<script>
+  const menu=document.getElementById('menu'), nav=document.getElementById('nav');
+  menu.addEventListener('click',()=>nav.classList.toggle('open'));
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+  document.getElementById('year').textContent=new Date().getFullYear();
+  document.getElementById('contactForm').addEventListener('submit',e=>{
+    e.preventDefault();
+    const name=document.getElementById('name').value.trim(), message=document.getElementById('message').value.trim();
+    const text=encodeURIComponent(`Halo Ronie Media AI, saya ${name}.
+
+${message}`);
+    window.open('https://wa.me/6281326478005?text='+text,'_blank','noopener');
+  });
+</script>
+</body></html>
